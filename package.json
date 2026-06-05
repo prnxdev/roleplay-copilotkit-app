@@ -12,6 +12,7 @@
     "@copilotkit/react-core": "^1.59.5",
     "@copilotkit/react-ui": "^1.59.5",
     "@copilotkit/runtime": "^1.59.5",
+    "@copilotkit/runtime-client-gql": "^1.59.5",
     "@tailwindcss/postcss": "^4.3.0",
     "next": "^16.2.7",
     "openai": "^6.42.0",
